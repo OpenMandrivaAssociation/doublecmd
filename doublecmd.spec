@@ -1,7 +1,7 @@
 %global debug_package %{nil}
  
 Name:           doublecmd
-Version:        1.2.8
+Version:        1.2.9
 Release:        1
 Summary:        Cross platform open source file manager with two panels
 Group:          File tools
